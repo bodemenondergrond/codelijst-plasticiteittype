@@ -56,4 +56,4 @@
 <https://data.bodemenondergrond.vlaanderen.be/id/conceptscheme/plasticiteittype> <http://www.w3.org/2004/02/skos/core#hasTopConcept> <https://data.bodemenondergrond.vlaanderen.be/id/concept/plasticiteittype/sterkplastisch> .
 <https://data.bodemenondergrond.vlaanderen.be/id/conceptscheme/plasticiteittype> <http://www.w3.org/2004/02/skos/core#hasTopConcept> <https://data.bodemenondergrond.vlaanderen.be/id/concept/plasticiteittype/weinigplastisch> .
 <https://data.bodemenondergrond.vlaanderen.be/id/conceptscheme/plasticiteittype> <http://www.w3.org/2004/02/skos/core#note> "Indicatie van plasticiteittype."@nl .
-<https://data.bodemenondergrond.vlaanderen.be/id/conceptscheme/plasticiteittype> <http://www.w3.org/2004/02/skos/core#prefLabel> "Conceptschema plasticiteittype"@nl .
+<https://data.bodemenondergrond.vlaanderen.be/id/conceptscheme/plasticiteittype> <http://www.w3.org/2004/02/skos/core#prefLabel> "Codelijst plasticiteit"@nl .

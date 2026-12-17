@@ -103,4 +103,4 @@ conceptscheme:plasticiteittype dc:identifier "be.vlaanderen.bodemenondergrond.da
     skos:definition "Indicatie van plasticiteittype."@nl;
     skos:hasTopConcept concept:matigplastisch, concept:nietplastisch, concept:plastisch, concept:sterkplastisch, concept:weinigplastisch;
     skos:note "Indicatie van plasticiteittype."@nl;
-    skos:prefLabel "Conceptschema plasticiteittype"@nl.
+    skos:prefLabel "Codelijst plasticiteit"@nl.
